@@ -15,6 +15,7 @@ async def main():
         user=os.getenv("DB_USER", "postgres"),
         password=os.getenv("DB_PASSWORD", ""),
         ssl=False,
+ 	timeout=5,
     )
 
     print(await conn.fetchval("SELECT version();"))
