@@ -12,6 +12,16 @@ DB_NAME = os.getenv("DB_NAME")
 DB_USER = os.getenv("DB_USER")
 DB_PASSWORD = os.getenv("DB_PASSWORD")
 
+GOOGLE_SHEETS_ENABLED = os.getenv("GOOGLE_SHEETS_ENABLED", "false").strip().lower() in {"1", "true", "yes", "on"}
+GOOGLE_SHEET_ID = os.getenv("GOOGLE_SHEET_ID") or os.getenv("GOOGLE_SHEETS_SPREADSHEET_ID")
+GOOGLE_SHEET_MAIN_TAB = os.getenv("GOOGLE_SHEET_MAIN_TAB") or os.getenv("GOOGLE_SHEETS_WORKSHEET_NAME", "Очередь Полигона")
+GOOGLE_SHEETS_CREDENTIALS = (
+    os.getenv("GOOGLE_SHEETS_CREDENTIALS")
+    or os.getenv("GOOGLE_SERVICE_ACCOUNT_JSON")
+    or os.getenv("GOOGLE_APPLICATION_CREDENTIALS")
+)
+POLYGON_CHECK_DUPLICATE_TG = os.getenv("POLYGON_CHECK_DUPLICATE_TG", "false").strip().lower() in {"1", "true", "yes", "on"}
+
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN is not set in .env")
 

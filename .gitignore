@@ -4,3 +4,8 @@ __pycache__/
 *.db
 .tools/
 Readme Admin.md
+API/
+_backups/
+cash_sup_bot dev/
+_push_work/
+_push_work*/

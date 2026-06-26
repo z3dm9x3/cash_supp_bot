@@ -32,10 +32,13 @@ Telegram-бот для ручной и отложенной рассылки с�
 
 - `/dev_admin`
 - `/dev_support`
+- `/dev_manager`
+- `/dev_casher`
 - `/dev_user`
 - `/dev_ban`
 - `/dev_unban`
 - `/dev_iam`
+- `/dev_poly tab`
 
 ## Роли и доступ
 
@@ -43,7 +46,9 @@ Telegram-бот для ручной и отложенной рассылки с�
 
 - `blocked` - `-1`
 - `user` - `1`
-- `support` - `2`
+- `casher` - `2`
+- `manager` - `3`
+- `support` - `4`
 - `custom` - `1`
 - `admin` - `9`
 
